@@ -20,6 +20,9 @@
   - `Application`: Manages projects, active project, and provides methods to create projects and add todos.
   - `UIManager`: Handles user interface interactions, such as displaying projects, todos, and handling user input.
 
+![image](https://github.com/3ein39/odin-TodoList/assets/37001450/960cd3c9-b7ac-4c87-9871-09f0d12b8c8a)
+
+
 ## User Interface
 
 - Designed the user interface for the application:
